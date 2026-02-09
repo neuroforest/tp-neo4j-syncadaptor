@@ -1,9 +1,9 @@
 {
 	"title": "$:/plugins/neuroforest/neo4j-syncadaptor",
+	"name": "Neo4j sync adaptor",
 	"description": "Synchronize changes from the node.js server to the Neo4j database",
 	"list": "readme",
-	"name": "Neo4j sync adaptor",
-	"source": "https://github.com/neuroforest/tw5-plugins.git",
+	"source": "https://github.com/neuroforest/tp-neo4j-syncadaptor.git",
 	"stability": "STABILITY_2_STABLE",
-	"version": "1.0.2"
+	"version": "1.0.3"
 }
